@@ -1,6 +1,6 @@
 A project from DataQuest's Data Analyst in Python path (www.dataquest.io). 
 
-We role-played as an analyst working to provide insights for the Australian Department of Education, Training and Employment (DETE) and Technical and Further Education (TAFE) by analyzing the results of their employee exit surveys.
+We role-played as an analyst working to provide insights on employee satisfaction for the Australian Department of Education, Training and Employment (DETE) and Technical and Further Education (TAFE) by analyzing the results of their employee exit surveys.
 
 All work performed in Jupyter Notebook using Python.
 

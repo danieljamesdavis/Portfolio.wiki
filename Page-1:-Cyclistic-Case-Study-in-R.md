@@ -10,5 +10,5 @@ I performed all computation in RStudio locally on my machine, while I organized 
 
 Project files in this Repo:
 
-1. "CyclisticRCaseStudy.html" - [Link!](https://htmlpreview.github.io/?https://github.com/danieljamesdavis/Portfolio/blob/main/CyclisticRCaseStudy.html/target="_blank")
+1. "CyclisticRCaseStudy.html" - [Link!](https://htmlpreview.github.io/?https://github.com/danieljamesdavis/Portfolio/blob/main/CyclisticRCaseStudy.html)
 2. Source data - [Link!](https://divvy-tripdata.s3.amazonaws.com/index.html)

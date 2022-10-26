@@ -5,7 +5,7 @@ Table of contents:
 1. [Cyclistic Case Study in R](https://github.com/danieljamesdavis/Portfolio/wiki/Cyclistic-Case-Study-in-R)
 2. [Pokemon Summary Statistics Tableau Dashboard](https://github.com/danieljamesdavis/Portfolio/wiki/Pokemon-Summary-Statistics-Tableau-Dashboard)
 3. [AU Department of Education: Cleaning and Analyzing Employee Exit Surveys](https://github.com/danieljamesdavis/Portfolio/wiki/AU-Department-of-Education:-Cleaning-and-Analyzing-Employee-Exit-Surveys)
-4. Page 4 - ROFL
+4. [Exploring eBay Car Sales Data](https://github.com/danieljamesdavis/Portfolio/wiki/Exploring-eBay-Car-Sales-Data)
 5. Page 5 - ROFLMAO
 6. Page 6 - LOLMAO
 

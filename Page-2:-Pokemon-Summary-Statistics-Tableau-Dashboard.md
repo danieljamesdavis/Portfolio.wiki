@@ -5,7 +5,7 @@ Please see the accompanying .ipynb file in this Repo if you are interested in le
 **Project files in this Repo:**
 1. "pokemon.xlsx" - Original data
 2. "Pokemon_Clean.xlsx" - Cleaned data
-3. "Pokemon Tableau.ipynb" - Summary of data cleaning
+3. "Pokemon Tableau.ipynb" - Summary of data cleaning - [Link!](https://github.com/danieljamesdavis/Portfolio/blob/main/PokemonTableau.ipynb)
 4. Link below to dashboard - The dashboard itself hosted on Tableau Public
 
 https://public.tableau.com/app/profile/dan.davis1789/viz/PokemonViz_16637065734140/Dashboard#1

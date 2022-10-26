@@ -1,5 +1,7 @@
 Making a Tableau Dashboard in pretty colors with Pokemon data from an unknown source. (Thank you, whoever you are.) This data includes all Pokemon from the Red/Blue games through the X/Y games, so Bulbasaur through Zygarde.
 
+Please see the accompanying .ipynb file in this Repo if you are interested in learning more about the cleaning I did on this data. Please forgive the appearance of the "Ã" or "Â" characters, this is a bug from hosting Jupyter Notebooks inside Git I haven't solved yet.
+
 **Project files in this Repo:**
 1. "pokemon.xlsx" - Original data
 2. "Pokemon_Clean.xlsx" - Cleaned data
@@ -7,9 +9,6 @@ Making a Tableau Dashboard in pretty colors with Pokemon data from an unknown so
 4. Link below to dashboard - The dashboard itself hosted on Tableau Public
 
 https://public.tableau.com/app/profile/dan.davis1789/viz/PokemonViz_16637065734140/Dashboard#1
-
-### **DATA CLEANING**
-Please see the accompanying .ipynb file in this Repo if you are interested in learning more about the cleaning I did on this data. Please forgive the appearance of the "Ã" or "Â" characters, this is a bug from hosting Jupyter Notebooks inside Git I haven't solved yet.
 
 ### **To Do List**
 

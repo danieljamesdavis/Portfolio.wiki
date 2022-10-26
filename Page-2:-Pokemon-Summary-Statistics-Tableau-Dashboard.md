@@ -1,4 +1,4 @@
-Making a Tableau Dashboard in pretty colors with Pokemon data from an unknown source. (Thank you, whoever you are.)
+Making a Tableau Dashboard in pretty colors with Pokemon data from an unknown source. (Thank you, whoever you are.) This data includes all Pokemon from the Red/Blue games through the X/Y games, so Bulbasaur through Zygarde.
 
 **Project files in this Repo:**
 1. "pokemon.xlsx" - Original data

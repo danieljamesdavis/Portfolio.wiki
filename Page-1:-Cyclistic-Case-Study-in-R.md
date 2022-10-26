@@ -8,7 +8,7 @@ I performed all computation in RStudio locally on my machine, while I organized 
 
 Project files in this Repo:
 
-1. CyclisticRCaseStudy.html - https://htmlpreview.github.io/?https://github.com/danieljamesdavis/Portfolio/blob/main/CyclisticRCaseStudy.html
+1. "CyclisticRCaseStudy.html" - You must use the following link, or you'll have to use "Save Page As..." and then open it from your local machine if you're grabbing the file right from the repo. - https://htmlpreview.github.io/?https://github.com/danieljamesdavis/Portfolio/blob/main/CyclisticRCaseStudy.html
 2. Link to the source data below:
 
 https://divvy-tripdata.s3.amazonaws.com/index.html

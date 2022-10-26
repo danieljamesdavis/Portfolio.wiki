@@ -1,6 +1,6 @@
 A project from DataQuest's Data Analyst in Python path ([www.dataquest.io](http://www.dataquest.io/)).
 
-We are investigating a dataset gathered by John Hogue at the UCI Machine Learning Repository regarding traffic on the I-94 freeway in the northern part of the US-Midwest region. This was an exercise in cleaning data, and then analyzing the resulting dataset for insights on the German used car market. The task was to answer questions such as "Is traffic usually heavier in the summer or the winter?"
+We are investigating a dataset gathered by John Hogue at the UCI Machine Learning Repository regarding traffic on the I-94 freeway in the northern part of the US-Midwest region. The task was to clean and analyze the data to then answer questions such as "Is traffic usually heavier in the summer or the winter?"
 
 All work performed in Jupyter Notebook using Python.
 

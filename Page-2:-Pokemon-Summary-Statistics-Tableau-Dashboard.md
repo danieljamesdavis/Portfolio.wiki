@@ -2,7 +2,9 @@
 
 Project files in this Repo:
 -"pokemon.xlsx"
+
 -"Pokemon_Clean.xlsx"
+
 -"Pokemon Tableau.ipynb"
 
 Link below to dashboard:

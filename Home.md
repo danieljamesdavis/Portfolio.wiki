@@ -2,7 +2,7 @@ Welcome to my Portfolio! This is the wiki page, please browse through any of my 
 
 
 Table of contents:
-1. [Page 1] - LOL
+1. [Page 1](https://github.com/danieljamesdavis/Portfolio/wiki/Page-1:-Cyclistic-Case-Study-in-R) - LOL
 2. Page 2 - KEK
 3. Page 3 - LMAO
 4. Page 4 - ROFL

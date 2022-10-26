@@ -11,7 +11,7 @@ https://public.tableau.com/app/profile/dan.davis1789/viz/PokemonViz_166370657341
 ### **DATA CLEANING**
 Please see the accompanying .ipynb file in this Repo if you are interested in learning more about the cleaning I did on this data. Please forgive the appearance of the "Ã" or "Â" characters, this is a bug from hosting Jupyter Notebooks inside Git I haven't solved yet.
 
-### **CLEANING STEPS**
+### **To Do List**
 
 -Instead of having 2 entries for a pokemon, make a Type1 and Type2 column, with Type2 able to have a null value - DONE
 

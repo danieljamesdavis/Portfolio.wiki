@@ -1,25 +1,25 @@
-Making a Tableau Dashboard in pretty colors with Pokemon data from an unknown source. (Thank you, whoever you are.)
+#Making a Tableau Dashboard in pretty colors with Pokemon data from an unknown source. (Thank you, whoever you are.)
 
-Link below:
-https://public.tableau.com/app/profile/dan.davis1789/viz/PokemonViz_16637065734140/Dashboard#1
+##Link below:
+###https://public.tableau.com/app/profile/dan.davis1789/viz/PokemonViz_16637065734140/Dashboard#1
 
-DATA CLEANING
-Please see the accompanying .ipynb file in this Repo if you are interested in learning more about the cleaning I did on this data. Please forgive the appearance of the "Ã" or "Â" characters, this is a bug from hosting Jupyter Notebooks inside Git I haven't solved yet.
+#DATA CLEANING
+##Please see the accompanying .ipynb file in this Repo if you are interested in learning more about the cleaning I did on this data. ##Please forgive the appearance of the "Ã" or "Â" characters, this is a bug from hosting Jupyter Notebooks inside Git I haven't solved yet.
 
-CLEANING STEPS
+#CLEANING STEPS
 
-#-Instead of having 2 entries for a pokemon, make a Type1 and Type2 column, with Type2 able to have a null value - DONE
+##-Instead of having 2 entries for a pokemon, make a Type1 and Type2 column, with Type2 able to have a null value - DONE
 
-#To Dos (For me)
+##To Dos (For me)
 
-#-Counting the number of pokemon total by type - DONE
+##-Counting the number of pokemon total by type - DONE
 
-#-Average stats of each pokemon by type - DONE
+##-Average stats of each pokemon by type - DONE
 
-#-Average attack power of pokemon moves per type - DONE
+##-Average attack power of pokemon moves per type - DONE
 
-#-Make clicking a tooltip of a certain type trigger a filtering on a table of all the pokemon.
+##-Make clicking a tooltip of a certain type trigger a filtering on a table of all the pokemon.
 
-#-Counting the number of evolutions per type
+##-Counting the number of evolutions per type
 
-#-How many evolutions change the pokemons type? (Is there a new Type1 ever, or does it only ever just add/remove a Type2?)
+##-How many evolutions change the pokemons type? (Is there a new Type1 ever, or does it only ever just add/remove a Type2?)

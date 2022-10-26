@@ -1,6 +1,11 @@
 ### Making a Tableau Dashboard in pretty colors with Pokemon data from an unknown source. (Thank you, whoever you are.)
 
-Link below:
+Project files in this Repo:
+-"pokemon.xlsx"
+-"Pokemon_Clean.xlsx"
+-"Pokemon Tableau.ipynb"
+
+Link below to dashboard:
 https://public.tableau.com/app/profile/dan.davis1789/viz/PokemonViz_16637065734140/Dashboard#1
 
 ### DATA CLEANING

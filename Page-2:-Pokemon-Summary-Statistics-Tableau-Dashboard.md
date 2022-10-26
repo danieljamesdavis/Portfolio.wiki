@@ -1,17 +1,17 @@
-### Making a Tableau Dashboard in pretty colors with Pokemon data from an unknown source. (Thank you, whoever you are.)
+Making a Tableau Dashboard in pretty colors with Pokemon data from an unknown source. (Thank you, whoever you are.)
 
-Project files in this Repo:\n
--"pokemon.xlsx"\n
--"Pokemon_Clean.xlsx"\n
+**Project files in this Repo:**
+-"pokemon.xlsx"
+-"Pokemon_Clean.xlsx"
 -"Pokemon Tableau.ipynb"
 
 Link below to dashboard:
 https://public.tableau.com/app/profile/dan.davis1789/viz/PokemonViz_16637065734140/Dashboard#1
 
-### DATA CLEANING
+### **DATA CLEANING**
 Please see the accompanying .ipynb file in this Repo if you are interested in learning more about the cleaning I did on this data. Please forgive the appearance of the "Ã" or "Â" characters, this is a bug from hosting Jupyter Notebooks inside Git I haven't solved yet.
 
-### CLEANING STEPS
+### **CLEANING STEPS**
 
 -Instead of having 2 entries for a pokemon, make a Type1 and Type2 column, with Type2 able to have a null value - DONE
 

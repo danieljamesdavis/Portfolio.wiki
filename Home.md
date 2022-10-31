@@ -9,3 +9,5 @@ Table of contents:
 5. [Pokemon Summary Statistics Tableau Dashboard](https://github.com/danieljamesdavis/Portfolio/wiki/Pokemon-Summary-Statistics-Tableau-Dashboard)
 
 **NOTE:** Please use all posted links in each wiki page for the simplest viewing experience of each project file. Else, for certain files, opening them is a tad more complex.
+
+Link back to my portfolio website: https://danieljamesdavis.github.io/

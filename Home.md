@@ -7,7 +7,7 @@ Table of contents:
 3. [Exploring eBay Car Sales Data](https://github.com/danieljamesdavis/Portfolio/wiki/Exploring-eBay-Car-Sales-Data)
 4. [Finding Heavy Traffic Indicators on the Interstate 94 Freeway](https://github.com/danieljamesdavis/Portfolio/wiki/Finding-Heavy-Traffic-Indicators-on-the-Interstate-94-Freeway)
 5. [Pokemon Summary Statistics Tableau Dashboard](https://github.com/danieljamesdavis/Portfolio/wiki/Pokemon-Summary-Statistics-Tableau-Dashboard)
-6. [SQL Inventory Analysis](https://github.com/danieljamesdavis/Portfolio/wiki/SQL_Inventory_Analysis)
+6. [SQL Inventory Analysis](https://github.com/danieljamesdavis/Portfolio/blob/main/SQL_Inventory_Analysis.ipynb)
 
 **NOTE:** Please use all posted links in each wiki page for the simplest viewing experience of each project file. Else, for certain files, opening them is a tad more complex.
 

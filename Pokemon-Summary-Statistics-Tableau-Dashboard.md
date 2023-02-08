@@ -19,6 +19,10 @@ Please see the accompanying .ipynb file in this Repo if you are interested in le
 
 -Create parameters that allow the user to only show certain types of data in the views. Examples are being able to select types, pokemon from a certain game (would require a calculated field assigning the game each section of the pokedex comes from - red/blue, gold/silver, ruby/sapphire, etc.), first/second/third evolutions (would require a calculated field that checks if the pokemon is an evolved or base evolution)
 
+-Come up with some ideas for tooltip vizzes and add them accordingly to certain views
+
+-Break out the views into seperate sheets so that there is less clutter
+
 ### **Completed To Do's**
 
 -Counting the number of pokemon total by type - DONE

@@ -11,16 +11,6 @@ Please see the accompanying .ipynb file in this Repo if you are interested in le
 
 ### **To Do List**
 
--Instead of having 2 entries for a pokemon, make a Type1 and Type2 column, with Type2 able to have a null value - DONE
-
-To Dos (For me)
-
--Counting the number of pokemon total by type - DONE
-
--Average stats of each pokemon by type - DONE
-
--Average attack power of pokemon moves per type - DONE
-
 -Make clicking a tooltip of a certain type trigger a filtering on a table of all the pokemon.
 
 -Counting the number of evolutions per type
@@ -28,3 +18,13 @@ To Dos (For me)
 -How many evolutions change the pokemons type? (Is there a new Type1 ever, or does it only ever just add/remove a Type2?)
 
 -Create parameters that allow the user to only show certain types of data in the views. Examples are being able to select types, pokemon from a certain game (would require a calculated field assigning the game each section of the pokedex comes from - red/blue, gold/silver, ruby/sapphire, etc.), first/second/third evolutions (would require a calculated field that checks if the pokemon is an evolved or base evolution)
+
+### **Completed To Do's**
+
+-Counting the number of pokemon total by type - DONE
+
+-Average stats of each pokemon by type - DONE
+
+-Average attack power of pokemon moves per type - DONE
+
+-Instead of having 2 entries for a pokemon, make a Type1 and Type2 column, with Type2 able to have a null value - DONE

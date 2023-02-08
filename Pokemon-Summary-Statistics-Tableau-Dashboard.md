@@ -26,3 +26,5 @@ To Dos (For me)
 -Counting the number of evolutions per type
 
 -How many evolutions change the pokemons type? (Is there a new Type1 ever, or does it only ever just add/remove a Type2?)
+
+-Create parameters that allow the user to only show certain types of data in the views. Examples are being able to select types, pokemon from a certain game (would require a calculated field assigning the game each section of the pokedex comes from - red/blue, gold/silver, ruby/sapphire, etc.), first/second/third evolutions (would require a calculated field that checks if the pokemon is an evolved or base evolution)

@@ -11,6 +11,8 @@ Please see the accompanying .ipynb file in this Repo if you are interested in le
 
 ### **To Do List**
 
+-Make user filtering possible by creating a custom filter option for the viewer on the dashboard
+
 -Make clicking a tooltip of a certain type trigger a filtering on a table of all the pokemon.
 
 -Counting the number of evolutions per type

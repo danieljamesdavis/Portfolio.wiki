@@ -11,7 +11,7 @@ Please see the accompanying .ipynb file in this Repo if you are interested in le
 
 ### **To Do List**
 
--Make user filtering possible by creating a custom filter option for the viewer on the dashboard
+-Make user filtering possible by creating a custom filter option for the viewer on the dashboard, for example being able to filter based by games/generation, perhaps storing an array of games they occur in in a single field to demonstrate field nesting
 
 -Make clicking a tooltip of a certain type trigger a filtering on a table of all the pokemon.
 
